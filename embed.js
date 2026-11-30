@@ -289,6 +289,30 @@
 #vp-deals .md .evt .evt-go{display:none}\
 @media (max-width:640px){#vp-deals .evt{grid-template-columns:1fr;padding:18px 16px 22px}#vp-deals .evt-h{font-size:30px}#vp-deals .evt-r{text-align:left;min-width:0}#vp-deals .evt-cd{font-size:24px}}\
 @media (prefers-reduced-motion:reduce){#vp-deals .evt.live .evt-st::before{animation:none}}\
+/* ---------- Christmas theme: evergreen, cranberry, gold — light page, snowfall only inside the today card ---------- */\
+#vp-deals.th-christmas{--vp:#0F4D2E;--vp-2:#1E6B45;--acc:#B3202A;--gold:#B8912B;--ld-red:#B3202A;--ld-blue:#0F4D2E;--mon:#1E6B45;--tue:#B3202A;--wed:#9A7400;--thu:#0F4D2E;--fri:#B3202A;--sat:#1E6B45;--sun:#9A7400}\
+#vp-deals.th-christmas .hd{border-bottom:1px solid rgba(184,145,43,.35);padding-bottom:18px}\
+#vp-deals.th-christmas .kicker{color:var(--acc);display:flex;align-items:center;gap:8px}\
+#vp-deals.th-christmas .kicker::before{content:"";width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'%23B8912B\' stroke-width=\'1.6\' stroke-linecap=\'round\'%3E%3Cpath d=\'M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2M12 2l2 2M12 22l-2-2M12 22l2-2\'/%3E%3C/svg%3E") center/contain no-repeat;flex:none}\
+#vp-deals.th-christmas h2.ttl{color:var(--vp)}\
+#vp-deals.th-christmas h2.ttl span{color:var(--acc)}\
+#vp-deals.th-christmas .stores button[aria-pressed="true"]{background:var(--vp);border-color:var(--vp)}\
+#vp-deals.th-christmas .today{background:linear-gradient(160deg,#145A36,#0A3A22 70%)}\
+#vp-deals.th-christmas .today::before{background:var(--gold)}\
+#vp-deals.th-christmas .today .big em{color:#E8C766}\
+#vp-deals.th-christmas .today>div,#vp-deals.th-christmas .today .go{position:relative;z-index:1}\
+#vp-deals.th-christmas .today .go:hover{background:#E8C766;color:#0A3A22}\
+#vp-deals.th-christmas .today::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 24px 30px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90px 140px,rgba(255,255,255,.85) 50%,transparent 51%),radial-gradient(2.5px 2.5px at 160px 70px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 230px 180px,rgba(255,255,255,.75) 50%,transparent 51%),radial-gradient(2px 2px at 300px 100px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 330px 20px,rgba(255,255,255,.8) 50%,transparent 51%);background-size:360px 220px;animation:vpSnow 16s linear infinite}\
+@keyframes vpSnow{from{background-position:0 -220px}to{background-position:36px 0}}\
+#vp-deals.th-christmas .day.is-today{border-color:var(--vp);box-shadow:0 0 0 2px var(--vp)}\
+#vp-deals.th-christmas .day .n span.tdy{background:var(--acc)}\
+#vp-deals.th-christmas .house{border-color:var(--vp)}\
+#vp-deals.th-christmas .house .it{border-left-color:var(--gold)}\
+#vp-deals.th-christmas .deal .shop{background:var(--vp)}\
+#vp-deals.th-christmas .deal .shop:hover,#vp-deals.th-christmas .md .allbtn:hover{background:var(--acc)}\
+#vp-deals.th-christmas .md .allbtn{background:var(--vp)}\
+#vp-deals.th-christmas .ov{background:rgba(10,58,34,.55)}\
+@media (prefers-reduced-motion:reduce){#vp-deals.th-christmas .today::after{animation:none}}\
 @media (max-width:900px){#vp-deals .feat{grid-template-columns:1fr}#vp-deals h2.ttl{font-size:30px}}\
 @media (max-width:640px){#vp-deals .house .items{grid-template-columns:1fr}#vp-deals{padding:20px 12px 48px}#vp-deals .dows{display:none}#vp-deals .grid{grid-template-columns:1fr 1fr}#vp-deals .day.blank{display:none}#vp-deals .day{min-height:116px}#vp-deals .earlier.on{display:flex}#vp-deals .legend{display:none}#vp-deals .day.past.collapsed{display:none}#vp-deals .today{grid-template-columns:1fr}#vp-deals .today .go{text-align:center}#vp-deals .deal{grid-template-columns:52px 1fr}#vp-deals .deal .shop,#vp-deals .shops{grid-column:2;justify-self:start;justify-content:flex-start;max-width:none}#vp-deals .md{top:auto;bottom:0;left:0;transform:none;width:100%;max-height:90vh}}\
 @media (prefers-reduced-motion:reduce){#vp-deals *{transition:none !important}}';

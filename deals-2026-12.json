@@ -1,0 +1,156 @@
+{
+  "month": "2026-12",
+  "title": "December",
+  "lede": "Every day has its own deal at Valley Pure. Tap any date to see what's on sale, then shop it at your store.",
+  "links": {
+    "base": "https://valleypure.net",
+    "storePrefix": true,
+    "brandPath": "/brands/{slug}",
+    "offersPath": "/offers",
+    "overrides": {
+      "grön": "/brands/gron",
+      "Lost Farm": "/brands/lost-farms",
+      "Loud + Clear": "/brands/loud-and-clear",
+      "Emerald Bay Extracts": "/brands/emerald-bay"
+    }
+  },
+  "stores": [
+    { "id": "woodlake", "name": "Woodlake" },
+    { "id": "farmersville", "name": "Farmersville" },
+    { "id": "lindsay", "name": "Lindsay" },
+    { "id": "lemoore", "name": "Lemoore" },
+    { "id": "tulare", "name": "Tulare" }
+  ],
+  "defaultStore": "farmersville",
+  "featureDays": {},
+  "featureLabels": {},
+  "tbdNote": "This day's lineup posts soon. Your house specials and every-day deals below are on now, and your store's menu always has the latest.",
+  "week": {
+    "sun": {
+      "id": "Yummi Karma Sunday",
+      "deals": [
+        { "b": ["Yummi Karma"], "pct": "40%", "o": "Off Yummi Karma", "top": true },
+        { "b": ["PUSHA"], "pct": "BOGO", "o": "Buy one, get one" },
+        { "b": ["STIIIZY", "Jeeter", "Dabwoods"], "pct": "30%", "o": "Off" },
+        { "b": ["Care By Design", "Vior", "PlugPlay"], "pct": "30%", "o": "Off" },
+        { "b": ["Duffy's", "C4", "Juiced", "Potters"], "pct": "30%", "o": "Off select items" },
+        { "b": ["CAM", "Camino", "Kiva"], "pct": "30%", "o": "Off" }
+      ]
+    },
+    "mon": {
+      "id": "PUSHA Monday",
+      "deals": [
+        { "b": ["PUSHA"], "pct": "BOGO", "o": "Vape BOGO — buy one, get one", "top": true },
+        { "b": ["Jeeter", "Dabwoods", "STIIIZY", "PlugPlay"], "pct": "30%", "o": "Off select items" },
+        { "b": ["Geek THCX", "Vior"], "pct": "30%", "o": "Off" },
+        { "b": ["UpNorth", "Maven", "Tutti"], "pct": "30%", "o": "Off" },
+        { "b": ["C4", "Juiced", "Potters"], "pct": "30%", "o": "Off select items" }
+      ]
+    },
+    "tue": {
+      "id": "Dime Tuesday",
+      "deals": [
+        { "b": ["Dime", "Lumpy's"], "pct": "40%", "o": "Off Dime Industries and Lumpy's Flowers", "top": true, "name": "Dime Industries, Lumpy's Flowers" },
+        { "b": ["PUSHA"], "pct": "BOGO", "o": "Vape BOGO — buy one, get one" },
+        { "b": ["STIIIZY", "Jeeter", "Dabwoods", "PlugPlay"], "pct": "30%", "o": "Off select items" },
+        { "b": ["Terpwoods", "Papa's Herb"], "pct": "30%", "o": "Off" },
+        { "b": ["Kingroll", "Kingpen", "LAX", "Globs", "Potters"], "pct": "30%", "o": "Off" },
+        { "b": ["C4", "Juiced", "Vior"], "pct": "30%", "o": "Off select items" }
+      ]
+    },
+    "wed": {
+      "id": "Cake Wednesday",
+      "deals": [
+        { "b": ["Cake"], "pct": "40%", "o": "Off Cake — she hits different", "top": true },
+        { "b": ["PUSHA"], "pct": "BOGO", "o": "Vape BOGO — buy one, get one" },
+        { "b": ["STIIIZY", "Jeeter", "Dabwoods", "PlugPlay"], "pct": "30%", "o": "Off select items" },
+        { "b": ["Raw Garden", "Vior", "Dee Thai"], "pct": "30%", "o": "Off" },
+        { "b": ["Blem", "Lost Farm", "Maven"], "pct": "30%", "o": "Off" },
+        { "b": ["ABX", "C4", "Juiced", "Globs", "Potters"], "pct": "30%", "o": "Off select items" }
+      ]
+    },
+    "thu": {
+      "id": "Zetti × Connected Thursday",
+      "deals": [
+        { "b": ["Zetti"], "pct": "50%", "o": "Off Zetti", "top": true },
+        { "b": ["Connected"], "pct": "40%", "o": "40% off cold chain · 30% off 3.5g & 10g", "top": true },
+        { "b": ["Lumpy's", "PlugPlay"], "pct": "40%", "o": "Off Lumpy's Flowers and PlugPlay" },
+        { "b": ["PUSHA", "Almora"], "pct": "BOGO", "o": "Buy one, get one" },
+        { "b": ["STIIIZY", "Jeeter", "Dabwoods"], "pct": "30%", "o": "Off select items" },
+        { "b": ["C4", "Juiced", "Sense", "Vior"], "pct": "30%", "o": "Off select items" },
+        { "b": ["Sluggers", "CAM", "Globs", "Potters"], "pct": "30%", "o": "Off" }
+      ]
+    },
+    "fri": {
+      "id": "Friday Stock-Up",
+      "deals": [
+        { "b": ["Cowgirl", "West Coast Cure"], "pct": "40%", "o": "Off select items", "top": true },
+        { "b": ["PUSHA"], "pct": "BOGO", "o": "Buy one, get one · first-time customers get a free battery" },
+        { "b": ["Valley Pure"], "pct": "35%", "o": "Off prerolls & edibles" },
+        { "b": ["STIIIZY", "Dabwoods", "Jeeter", "PlugPlay"], "pct": "30%", "o": "Off" },
+        { "b": ["Maven", "LAX", "Kanha", "Vior"], "pct": "30%", "o": "Off" },
+        { "b": ["Heavy Hitters", "C4", "Juiced", "Rosin Tech Labs"], "pct": "30%", "o": "Off" },
+        { "b": ["ICED", "Loud + Clear", "Flavorade", "Potters"], "pct": "30%", "o": "Off" },
+        { "b": ["St. Ides", "Pabst", "Not Your Father's"], "pct": "30%", "o": "Off" }
+      ]
+    },
+    "sat": {
+      "id": "Deep-Discount Saturday",
+      "deals": [
+        { "b": ["Made"], "pct": "50%", "o": "Off Made", "top": true },
+        { "b": ["Valley Pure"], "pct": "BOGO", "o": "Concentrates — buy one, get one", "name": "Valley Pure Concentrates" },
+        { "b": ["PUSHA"], "pct": "BOGO", "o": "Vapes — buy one, get one", "name": "PUSHA Vapes" },
+        { "b": ["Alien Labs"], "pct": "40%", "o": "40% off cold chain · 30% off 3.5g & 10g" },
+        { "b": ["Muha Meds", "Cowgirl"], "pct": "40%", "o": "Off select items" },
+        { "b": ["Valley Pure"], "pct": "35%", "o": "Off prerolls & edibles" },
+        { "b": ["STIIIZY", "Jeeter", "Dabwoods", "PlugPlay"], "pct": "30%", "o": "Off" },
+        { "b": ["Kanha", "C4", "Juiced", "Potters"], "pct": "30%", "o": "Off" },
+        { "b": ["Smoken Promises", "Fig Farms", "Loud + Clear", "Geek THCX"], "pct": "30%", "o": "Off" },
+        { "b": ["St. Ides", "Pabst", "Not Your Father's", "Master Makers"], "pct": "30%", "o": "Off" }
+      ]
+    }
+  },
+  "sales": [],
+  "everyday": {
+    "deals": [
+      { "b": ["Valley Pure"], "pct": "BOGO", "o": "1g BOGO $20 · 2g BOGO $30 · every day", "house": true, "name": "Valley Pure Badder Concentrate" },
+      { "b": ["Valley Pure"], "pct": "2/$30", "o": "2 for $30 · every day", "house": true, "name": "Valley Pure Sauce Carts" },
+      { "b": ["Cowgirl"], "pct": "3/$30", "o": "3 for $30 · every day", "house": true, "name": "Cowgirl Vapes" },
+      { "b": ["Sherbinskis"], "pct": "30%", "o": "Off Sherbinskis — the 15th of every month", "from": 15, "to": 15, "tile": "Sherbinskis 30% off (15th)" },
+      { "b": ["Boutiq"], "pct": "30%", "o": "Off Boutiq — the last day of every month", "from": 31, "to": 31, "tile": "Boutiq 30% off (last day)" },
+      { "b": ["Kanha"], "pct": "30%", "o": "Off Kanha — every day at Woodlake & Lindsay", "stores": [ "woodlake", "lindsay" ] }
+    ]
+  },
+  "house": {
+    "brand": "Valley Pure",
+    "logo": "https://aaron-tgm.github.io/vp-deals/logos/valley-pure.png",
+    "eyebrow": "Valley Pure · every day",
+    "title": "House specials",
+    "section": "House specials",
+    "items": [
+      {
+        "big": "BOGO",
+        "label": "VP Badder concentrate",
+        "detail": "1g $20 · 2g $30"
+      },
+      {
+        "big": "2 for $30",
+        "label": "VP Sauce carts",
+        "detail": "Every day"
+      },
+      {
+        "big": "3 for $30",
+        "label": "Cowgirl vapes",
+        "detail": "Every day"
+      }
+    ]
+  },
+  "theme": {
+    "name": "christmas",
+    "from": 1,
+    "to": 31,
+    "kicker": "Valley Pure · Happy Holidays"
+  },
+  "finePrint": "Exclusions apply · While supplies last · Connected & Alien Labs flower deals are 3.5g and 10g only · Sherbinskis 30% off on the 15th · Boutiq 30% off on the last day of the month. Deals may vary by location; see your store's menu for details. Must be 21+ or 18+ with a valid medical recommendation. License numbers on each store page.",
+  "modalFinePrint": "Exclusions apply. While supplies last. Connected & Alien Labs flower deals are 3.5g and 10g only. Discounts cannot be combined unless stated."
+}
