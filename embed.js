@@ -344,7 +344,7 @@
     var MONTH_NAME = new Date(Y, M - 1, 1).toLocaleString('en-US', { month: 'long' });
     var dowOf = function (day) { return DOWS[(firstDow + day - 1) % 7]; };
     var WEEK = D.week, SALES = D.sales || [], EVERY = (D.everyday && D.everyday.deals) || [], FEATURE = D.featureDays || {};
-    var saleOn = function (day) { for (var i = 0; i < SALES.length; i++) if (day >= SALES[i].from && day <= SALES[i].to && (!SALES[i].stores || SALES[i].stores.indexOf(store) !== -1)) return SALES[i]; return null; };
+    var saleOn = function (day) { for (var i = 0; i < SALES.length; i++) if (day >= SALES[i].from && day <= SALES[i].to && (!SALES[i].days || SALES[i].days.indexOf(day) !== -1) && (!SALES[i].stores || SALES[i].stores.indexOf(store) !== -1)) return SALES[i]; return null; };
     var saleColors = function (el, S) { var c = S && S.colors; if (c) { el.style.setProperty('--ld-red', c[0]); el.style.setProperty('--ld-blue', c[1] || c[0]); } else { el.style.removeProperty('--ld-red'); el.style.removeProperty('--ld-blue'); } };
     var every = function (day) { return EVERY.filter(function (e) { return (e.from == null || (day >= e.from && day <= e.to)) && !(e.notDow && e.notDow.indexOf(dowOf(day)) !== -1); }); };
 
@@ -554,8 +554,9 @@
       if (hs.length) html += '<div class="sec"><div class="st"><h4 class="hs">' + esc((D.house && D.house.section) || 'House deals') + '</h4><small>Every day</small></div><div class="deals">' + hs.map(function (d) { return dealRow(d, 'var(--acc)').replace('class="deal', 'class="deal house-row'); }).join('') + '</div></div>';
       if (ph && EVERY[0]) html += '<div class="sec"><div class="st"><h4 class="ph">' + esc((D.featureLabels && D.featureLabels[day]) || 'Featured today') + '</h4></div><div class="deals">' + dealRow(EVERY[0], 'var(--pusha)') + '</div></div>';
       if (S) {
-        html += '<div class="sec"><div class="st"><h4 class="ld">' + esc(S.name) + '</h4><small>' + (day === S.to ? 'Ends tonight' : 'Through ' + DNAME[dowOf(S.to)] + ' ' + M + '/' + S.to) + '</small></div><div class="deals">' + saleDeals(S, day).map(function (d) { return dealRow(d, 'var(--ld-red)'); }).join('') + '</div></div>';
-        if (!S.replaces) html += '<details class="reg"><summary>Regular ' + DNAME[k] + ' deals also on today</summary><div class="deals">' + w.deals.map(function (d) { return dealRow(d, 'var(--' + k + ')'); }).join('') + '</div></details>';
+        html += '<div class="sec"><div class="st"><h4 class="ld">' + esc(S.name) + '</h4><small>' + (sday(S, day, 'note') || S.note || (day === S.to ? 'Ends tonight' : 'Through ' + DNAME[dowOf(S.to)] + ' ' + M + '/' + S.to)) + '</small></div><div class="deals">' + saleDeals(S, day).map(function (d) { return dealRow(d, 'var(--ld-red)'); }).join('') + '</div></div>';
+        if (S.keepRegular && w.deals.length) html += '<div class="sec"><div class="st"><h4>' + esc(w.id) + '</h4><small>Every ' + DNAME[k] + ' in ' + MONTH_NAME + '</small></div><div class="deals">' + w.deals.map(function (d) { return dealRow(d, 'var(--' + k + ')'); }).join('') + '</div></div>';
+        else if (!S.replaces) html += '<details class="reg"><summary>Regular ' + DNAME[k] + ' deals also on today</summary><div class="deals">' + w.deals.map(function (d) { return dealRow(d, 'var(--' + k + ')'); }).join('') + '</div></details>';
       } else {
         if (!w.deals.length) html += '<div class="sec"><div class="st"><h4>' + esc(w.id) + '</h4></div><p class="tbdn">' + esc(D.tbdNote || "Today's full lineup is on your store's menu.") + '</p></div>';
         else html += '<div class="sec"><div class="st"><h4>' + esc(w.id) + '</h4><small>Every ' + DNAME[k] + ' in ' + MONTH_NAME + '</small></div><div class="deals">' + w.deals.filter(function (d) { return !(ph && d.b.length === 1 && d.b[0] === 'PUSHA'); }).map(function (d) { return dealRow(d, 'var(--' + k + ')'); }).join('') + '</div></div>';

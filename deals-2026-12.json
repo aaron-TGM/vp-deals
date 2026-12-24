@@ -110,7 +110,63 @@
       ]
     }
   },
-  "sales": [],
+  "sales": [
+    {
+      "name": "STIIIZY 50% Off",
+      "legend": "STIIIZY 50% off 12/24–12/26 & 12/30–12/31",
+      "from": 24,
+      "to": 31,
+      "days": [
+        24,
+        25,
+        26,
+        30,
+        31
+      ],
+      "keepRegular": true,
+      "colors": [
+        "#B3202A",
+        "#0F4D2E"
+      ],
+      "tileHeadline": "50%|STIIIZY",
+      "tileSecondary": "STIIIZY 50% off today · plus the regular daily deals",
+      "todayBig": "<em>STIIIZY 50% off</em> today",
+      "todayRest": "Plus all of today's regular daily deals.",
+      "byDay": {
+        "24": {
+          "tileHeadline": "50%|STIIIZY · Christmas Eve",
+          "todayBig": "<em>Christmas Eve</em> — STIIIZY 50% off",
+          "todayRest": "Through Saturday 12/26 and again 12/30–12/31. Plus Thursday's regular deals.",
+          "note": "Through Sat 12/26 · back 12/30–12/31"
+        },
+        "25": {
+          "tileHeadline": "Open till 5pm|Merry Christmas",
+          "tileSecondary": "All stores close at 5pm · STIIIZY 50% off · plus Friday's deals",
+          "todayBig": "<em>Merry Christmas</em> — all stores close at 5pm",
+          "todayRest": "Open at the normal time, closing at 5pm. STIIIZY 50% off, plus Friday's regular deals.",
+          "note": "Through Sat 12/26 · back 12/30–12/31"
+        },
+        "26": {
+          "todayRest": "Last day of this round — STIIIZY is back at 50% off 12/30–12/31. Plus Saturday's regular deals.",
+          "note": "Ends tonight · back 12/30–12/31"
+        },
+        "30": {
+          "todayRest": "Through New Year's Eve. Plus Wednesday's regular deals.",
+          "note": "Through Thu 12/31"
+        },
+        "31": {
+          "tileHeadline": "50%|STIIIZY · New Year's Eve",
+          "todayBig": "<em>New Year's Eve</em> — STIIIZY 50% off",
+          "todayRest": "Plus Thursday's regular deals.",
+          "note": "Ends tonight"
+        }
+      },
+      "deals": [
+        { "b": [], "pct": "5PM", "o": { "default": "Open at the normal time (9am) · all stores close at 5pm", "tulare": "Open at the normal time (8am) · all stores close at 5pm" }, "name": "Christmas Day hours", "only": 25 },
+        { "b": ["STIIIZY"], "pct": "50%", "o": "Off STIIIZY", "top": true }
+      ]
+    }
+  ],
   "everyday": {
     "deals": [
       { "b": ["Valley Pure"], "pct": "BOGO", "o": "1g BOGO $20 · 2g BOGO $30 · every day", "house": true, "name": "Valley Pure Badder Concentrate" },
@@ -151,6 +207,6 @@
     "to": 31,
     "kicker": "Valley Pure · Happy Holidays"
   },
-  "finePrint": "Exclusions apply · While supplies last · Connected & Alien Labs flower deals are 3.5g and 10g only · Sherbinskis 30% off on the 15th · Boutiq 30% off on the last day of the month. Deals may vary by location; see your store's menu for details. Must be 21+ or 18+ with a valid medical recommendation. License numbers on each store page.",
+  "finePrint": "Exclusions apply · While supplies last · STIIIZY 50% off 12/24–12/26 and 12/30–12/31 · Christmas Day: all stores open at the normal time and close at 5pm · Connected & Alien Labs flower deals are 3.5g and 10g only · Sherbinskis 30% off on the 15th · Boutiq 30% off on the last day of the month. Deals may vary by location; see your store's menu for details. Must be 21+ or 18+ with a valid medical recommendation. License numbers on each store page.",
   "modalFinePrint": "Exclusions apply. While supplies last. Connected & Alien Labs flower deals are 3.5g and 10g only. Discounts cannot be combined unless stated."
 }
