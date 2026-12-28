@@ -113,16 +113,9 @@
   "sales": [
     {
       "name": "STIIIZY 50% Off",
-      "legend": "STIIIZY 50% off 12/24–12/26 & 12/30–12/31",
+      "legend": "STIIIZY 50% off 12/24–12/26",
       "from": 24,
-      "to": 31,
-      "days": [
-        24,
-        25,
-        26,
-        30,
-        31
-      ],
+      "to": 26,
       "keepRegular": true,
       "colors": [
         "#B3202A",
@@ -149,7 +142,28 @@
         "26": {
           "todayRest": "Last day of this round — STIIIZY is back at 50% off 12/30–12/31. Plus Saturday's regular deals.",
           "note": "Ends tonight · back 12/30–12/31"
-        },
+        }
+      },
+      "deals": [
+        { "b": [], "pct": "5PM", "o": { "default": "Open at the normal time (9am) · all stores close at 5pm", "tulare": "Open at the normal time (8am) · all stores close at 5pm" }, "name": "Christmas Day hours", "only": 25 },
+        { "b": ["STIIIZY"], "pct": "50%", "o": "Off STIIIZY", "top": true }
+      ]
+    },
+    {
+      "name": "STIIIZY 50% Off",
+      "legend": "STIIIZY 50% off 12/30–12/31",
+      "from": 30,
+      "to": 31,
+      "keepRegular": true,
+      "colors": [
+        "#B3202A",
+        "#0F4D2E"
+      ],
+      "tileHeadline": "50%|STIIIZY",
+      "tileSecondary": "STIIIZY 50% off today · plus the regular daily deals",
+      "todayBig": "<em>STIIIZY 50% off</em> today",
+      "todayRest": "Plus all of today's regular daily deals.",
+      "byDay": {
         "30": {
           "todayRest": "Through New Year's Eve. Plus Wednesday's regular deals.",
           "note": "Through Thu 12/31"
@@ -162,7 +176,6 @@
         }
       },
       "deals": [
-        { "b": [], "pct": "5PM", "o": { "default": "Open at the normal time (9am) · all stores close at 5pm", "tulare": "Open at the normal time (8am) · all stores close at 5pm" }, "name": "Christmas Day hours", "only": 25 },
         { "b": ["STIIIZY"], "pct": "50%", "o": "Off STIIIZY", "top": true }
       ]
     }
